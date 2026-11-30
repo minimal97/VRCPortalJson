@@ -1347,6 +1347,46 @@
             "Category": "Community Labs",
             "Worlds": [
                 {
+                    "ID": "wrld_c98afe1c-013f-47ce-a6c0-79657fa04894",
+                    "Name": "AiYoomie's Showa UnderGround Palace"
+                },
+                {
+                    "ID": "wrld_5f901893-dc66-491f-937f-cba79df61090",
+                    "Name": "City"
+                },
+                {
+                    "ID": "wrld_69a19c70-3fbe-48a7-82eb-58f7b3c4b6b8",
+                    "Name": "The Realm Beyond"
+                },
+                {
+                    "ID": "wrld_da9af5c9-5768-49ea-829b-bc8e56060388",
+                    "Name": "canadian_owo house"
+                },
+                {
+                    "ID": "wrld_00b7a0fa-ad1e-448b-b7f9-6ec620f7c727",
+                    "Name": "ComfortRoom"
+                },
+                {
+                    "ID": "wrld_efd8574e-e4a2-43a3-b5b3-176ec8005fb2",
+                    "Name": "The Comfy Valley"
+                },
+                {
+                    "ID": "wrld_03b587f3-e110-4191-85db-48eb1b1b0067",
+                    "Name": "Andromeda cube"
+                },
+                {
+                    "ID": "wrld_0026d643-beee-454f-9468-b3730e370a19",
+                    "Name": "stink world 2"
+                },
+                {
+                    "ID": "wrld_857d2583-69c9-4971-845b-00445ff29993",
+                    "Name": "SAPARi Spa"
+                },
+                {
+                    "ID": "wrld_703fa1ae-5900-48f5-98e4-8a649814e9e9",
+                    "Name": "Resort Island"
+                },
+                {
                     "ID": "wrld_ba2d8f8b-f4cf-43ab-881e-658393fab441",
                     "Name": "Bebe Chill room"
                 },
@@ -1425,46 +1465,6 @@
                 {
                     "ID": "wrld_95ed1224-4cc4-4dcb-bf6e-2e42af3c2de3",
                     "Name": "ハートの部屋"
-                },
-                {
-                    "ID": "wrld_186008f4-b20f-4d42-a3a4-1c0809b58095",
-                    "Name": "the den on a floating island"
-                },
-                {
-                    "ID": "wrld_fd260f17-08fb-4525-b59a-695f8ba39b70",
-                    "Name": "5ofy is your dad"
-                },
-                {
-                    "ID": "wrld_b3bcbd72-d97e-4b65-ab45-f27d9e73a0eb",
-                    "Name": "pond lite"
-                },
-                {
-                    "ID": "wrld_2ba7d2da-f2d2-45cf-beb3-dcda81c447c4",
-                    "Name": "Your First World"
-                },
-                {
-                    "ID": "wrld_eba143fe-9eb6-4730-9191-8b3894f9470b",
-                    "Name": "Yandere Sim Town"
-                },
-                {
-                    "ID": "wrld_d9bb5db8-e1f0-4d64-bbd9-59631a78c7d0",
-                    "Name": "Retro Winter"
-                },
-                {
-                    "ID": "wrld_ff79973a-d04b-4140-b8ab-c31c46070da2",
-                    "Name": "ǃ~ Helluva Drama Alley ~ǃ"
-                },
-                {
-                    "ID": "wrld_17d80c77-9b29-4468-a356-c04213cf0823",
-                    "Name": "Udon Event Calendar"
-                },
-                {
-                    "ID": "wrld_0c673a45-3b28-4f16-8e7d-ad42e8a05330",
-                    "Name": "架空鉄道 TR v1․1․6 21-22 自動運転ワールド"
-                },
-                {
-                    "ID": "wrld_16202c18-bfc2-4d6e-9ecd-cd20cadcf169",
-                    "Name": "Meetup - LZT"
                 }
             ]
         }
