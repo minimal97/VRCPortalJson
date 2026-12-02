@@ -1347,6 +1347,50 @@
             "Category": "Community Labs",
             "Worlds": [
                 {
+                    "ID": "wrld_67fac5b0-2427-4830-82eb-e7761d0f89b1",
+                    "Name": "Older Waifuwehr® Lounge （Deprecated）"
+                },
+                {
+                    "ID": "wrld_80bbe6af-4cfb-4e82-b05a-3f68371b89a4",
+                    "Name": "Cozy Cube"
+                },
+                {
+                    "ID": "wrld_97f6ad73-725d-4961-9268-44c6e69603a4",
+                    "Name": "Kitchen"
+                },
+                {
+                    "ID": "wrld_ecde7ce2-9166-4aaf-a5f8-eb483d254433",
+                    "Name": "tgk World"
+                },
+                {
+                    "ID": "wrld_1786a3f6-709d-4ad2-92de-a038b9450315",
+                    "Name": "chickens world ＃2"
+                },
+                {
+                    "ID": "wrld_e90d8489-4358-4886-a4a8-fbc82be658fa",
+                    "Name": "There Is Nothing Here"
+                },
+                {
+                    "ID": "wrld_409f616b-aa6e-4e7b-9852-41f7c913df29",
+                    "Name": "SimpleCatchBall"
+                },
+                {
+                    "ID": "wrld_e34b4d71-d552-439a-8fe4-a677a45f9ba9",
+                    "Name": "chill"
+                },
+                {
+                    "ID": "wrld_d436ed43-a2a6-48a9-985d-7d2126a8023c",
+                    "Name": "perf_test․bsp"
+                },
+                {
+                    "ID": "wrld_afc34d82-4609-467e-9079-bf7c1a06db27",
+                    "Name": "L＆DM's Cottage"
+                },
+                {
+                    "ID": "wrld_90f4e0f4-fa32-406e-8b79-7a745de6a160",
+                    "Name": "LxF Party World"
+                },
+                {
                     "ID": "wrld_ff194a5a-57e7-42e4-9348-5d4c13c86e65",
                     "Name": "FukuchiyamaDance2023"
                 },
@@ -1421,50 +1465,6 @@
                 {
                     "ID": "wrld_0026d643-beee-454f-9468-b3730e370a19",
                     "Name": "stink world 2"
-                },
-                {
-                    "ID": "wrld_857d2583-69c9-4971-845b-00445ff29993",
-                    "Name": "SAPARi Spa"
-                },
-                {
-                    "ID": "wrld_703fa1ae-5900-48f5-98e4-8a649814e9e9",
-                    "Name": "Resort Island"
-                },
-                {
-                    "ID": "wrld_ba2d8f8b-f4cf-43ab-881e-658393fab441",
-                    "Name": "Bebe Chill room"
-                },
-                {
-                    "ID": "wrld_2c3319ef-9f3f-4a1c-8c32-cb6b5ed1f93d",
-                    "Name": "Wilted of Sakura"
-                },
-                {
-                    "ID": "wrld_d0a62fc5-f0ca-474f-9e12-4c76c5e2c24b",
-                    "Name": "Nothing"
-                },
-                {
-                    "ID": "wrld_a2e15e23-be3b-432c-9403-91816bf03f29",
-                    "Name": "A Club in the Alleyway R"
-                },
-                {
-                    "ID": "wrld_b0cf8de5-0b8a-4344-96b8-99a8a87f5652",
-                    "Name": "Bar REST"
-                },
-                {
-                    "ID": "wrld_74858d27-92d6-4e06-90de-4468f0f61224",
-                    "Name": "Yokiba's flat"
-                },
-                {
-                    "ID": "wrld_4a4a4d9d-338d-4c42-9882-46c62224067d",
-                    "Name": "맵연습"
-                },
-                {
-                    "ID": "wrld_f7dc6803-7a19-4701-bedb-87ea17bf685f",
-                    "Name": "DPN3"
-                },
-                {
-                    "ID": "wrld_e59f1f8d-f8c4-4615-92c1-6dc8e54b383f",
-                    "Name": "Just a mirror"
                 }
             ]
         }
