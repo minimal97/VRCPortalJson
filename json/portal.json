@@ -1347,6 +1347,50 @@
             "Category": "Community Labs",
             "Worlds": [
                 {
+                    "ID": "wrld_a348b727-d87b-4dda-8791-4092caf2738d",
+                    "Name": "Bremen Outer Forest District"
+                },
+                {
+                    "ID": "wrld_f79cebed-8f3d-49ea-8809-b73b422b43c7",
+                    "Name": "Apato Sennn"
+                },
+                {
+                    "ID": "wrld_05dc5fe1-c8dd-486c-9506-32f0970d9bde",
+                    "Name": "绾来听春秋"
+                },
+                {
+                    "ID": "wrld_834bd145-49aa-40c7-960b-b44ffa82cdc4",
+                    "Name": "cill"
+                },
+                {
+                    "ID": "wrld_efcb335a-4e28-4345-8876-8849f84f6597",
+                    "Name": "DyWorld"
+                },
+                {
+                    "ID": "wrld_8b7b0e12-73c9-4bc8-9e0e-3c00333aa977",
+                    "Name": "ShoeShiners"
+                },
+                {
+                    "ID": "wrld_a304ec17-3b5a-4116-a680-752ecd635547",
+                    "Name": "․"
+                },
+                {
+                    "ID": "wrld_197c0f18-d698-4879-afd0-ebd05b754739",
+                    "Name": "SalvosForestCabinDe-Classified 1․1"
+                },
+                {
+                    "ID": "wrld_5d51dc84-22f4-41e2-83e3-95faa1c50727",
+                    "Name": "Bluntz Land"
+                },
+                {
+                    "ID": "wrld_5bccdb3b-04a8-4794-a2a2-9692a11fbc8c",
+                    "Name": "You Look Lonely․ I Can Fix That․"
+                },
+                {
+                    "ID": "wrld_91b98250-f594-46b3-88d6-3a047c3f1d00",
+                    "Name": "うちの趣味"
+                },
+                {
                     "ID": "wrld_67fac5b0-2427-4830-82eb-e7761d0f89b1",
                     "Name": "Older Waifuwehr® Lounge （Deprecated）"
                 },
@@ -1421,50 +1465,6 @@
                 {
                     "ID": "wrld_9dfaeb85-f3e9-4a9e-83fe-a03c891794e0",
                     "Name": "_"
-                },
-                {
-                    "ID": "wrld_733871cd-7182-4c35-8c15-9b500e6ea53a",
-                    "Name": "クリスタルのラボ"
-                },
-                {
-                    "ID": "wrld_d2a659f5-8210-46fc-980b-eeb72fe8f243",
-                    "Name": "YoshioLoveBeam"
-                },
-                {
-                    "ID": "wrld_8243b05b-dde1-48dd-82fc-6828d4225d3c",
-                    "Name": "Arab Land"
-                },
-                {
-                    "ID": "wrld_c98afe1c-013f-47ce-a6c0-79657fa04894",
-                    "Name": "AiYoomie's Showa UnderGround Palace"
-                },
-                {
-                    "ID": "wrld_5f901893-dc66-491f-937f-cba79df61090",
-                    "Name": "City"
-                },
-                {
-                    "ID": "wrld_69a19c70-3fbe-48a7-82eb-58f7b3c4b6b8",
-                    "Name": "The Realm Beyond"
-                },
-                {
-                    "ID": "wrld_da9af5c9-5768-49ea-829b-bc8e56060388",
-                    "Name": "canadian_owo house"
-                },
-                {
-                    "ID": "wrld_00b7a0fa-ad1e-448b-b7f9-6ec620f7c727",
-                    "Name": "ComfortRoom"
-                },
-                {
-                    "ID": "wrld_efd8574e-e4a2-43a3-b5b3-176ec8005fb2",
-                    "Name": "The Comfy Valley"
-                },
-                {
-                    "ID": "wrld_03b587f3-e110-4191-85db-48eb1b1b0067",
-                    "Name": "Andromeda cube"
-                },
-                {
-                    "ID": "wrld_0026d643-beee-454f-9468-b3730e370a19",
-                    "Name": "stink world 2"
                 }
             ]
         }
