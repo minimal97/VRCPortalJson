@@ -1347,6 +1347,50 @@
             "Category": "Community Labs",
             "Worlds": [
                 {
+                    "ID": "wrld_a7cd2b70-ee5d-45ea-9d57-ce3065b70076",
+                    "Name": "鑫の屋"
+                },
+                {
+                    "ID": "wrld_19a3f73a-f0bf-4636-9f6b-d526cf2907bd",
+                    "Name": "HagureKingdom_Dec20"
+                },
+                {
+                    "ID": "wrld_6ba4c095-a403-496d-9d6e-9accd1228641",
+                    "Name": "Home Wolrd"
+                },
+                {
+                    "ID": "wrld_523b4560-ee49-485f-b0ba-dd4e34dd0043",
+                    "Name": "test"
+                },
+                {
+                    "ID": "wrld_246f23ec-7dba-4dea-9697-96932c5dfbe6",
+                    "Name": "Shojis cozy nostalgia Corner"
+                },
+                {
+                    "ID": "wrld_f122d0e2-908e-4412-b8fe-3d9d2bd487ad",
+                    "Name": "Watery vibe"
+                },
+                {
+                    "ID": "wrld_dd317967-b190-4463-95b0-e0c9a00a8190",
+                    "Name": "test2"
+                },
+                {
+                    "ID": "wrld_5eed0827-bfbe-451c-a2ad-ce1fda298ddc",
+                    "Name": "prey vs hunters BETA"
+                },
+                {
+                    "ID": "wrld_92fb99c1-ebd5-4f8c-9db4-4feae25c6761",
+                    "Name": "ฐานลับของบอลคุง"
+                },
+                {
+                    "ID": "wrld_45105675-1b34-4e07-90d4-4f258302e8ae",
+                    "Name": "休息地纯净版"
+                },
+                {
+                    "ID": "wrld_bb1e055b-cd17-40a3-9073-8d1efa08e377",
+                    "Name": "Void Isle"
+                },
+                {
                     "ID": "wrld_a348b727-d87b-4dda-8791-4092caf2738d",
                     "Name": "Bremen Outer Forest District"
                 },
@@ -1421,50 +1465,6 @@
                 {
                     "ID": "wrld_e34b4d71-d552-439a-8fe4-a677a45f9ba9",
                     "Name": "chill"
-                },
-                {
-                    "ID": "wrld_d436ed43-a2a6-48a9-985d-7d2126a8023c",
-                    "Name": "perf_test․bsp"
-                },
-                {
-                    "ID": "wrld_afc34d82-4609-467e-9079-bf7c1a06db27",
-                    "Name": "L＆DM's Cottage"
-                },
-                {
-                    "ID": "wrld_90f4e0f4-fa32-406e-8b79-7a745de6a160",
-                    "Name": "LxF Party World"
-                },
-                {
-                    "ID": "wrld_ff194a5a-57e7-42e4-9348-5d4c13c86e65",
-                    "Name": "FukuchiyamaDance2023"
-                },
-                {
-                    "ID": "wrld_68819aeb-80ed-4122-9512-52f37aa3df62",
-                    "Name": "party room"
-                },
-                {
-                    "ID": "wrld_42ace031-5256-41a6-9937-cc1c12212cfc",
-                    "Name": "Coffeepaw Booth ＠2024CCE"
-                },
-                {
-                    "ID": "wrld_34346051-984c-463c-8d23-27aae06cc9b2",
-                    "Name": "プラザ≺雪城（ゆちぐしく）≻~Plaza ≺Yuchigushiku≻"
-                },
-                {
-                    "ID": "wrld_f57755d7-7882-42aa-b016-853d0f255d62",
-                    "Name": "sleeping room"
-                },
-                {
-                    "ID": "wrld_4de41897-1f8d-478a-be09-68cddbb8fb30",
-                    "Name": "Virility Factory （W․I․P）"
-                },
-                {
-                    "ID": "wrld_4edd7447-b56f-451a-adfd-80400405fb8a",
-                    "Name": "totonnの絵 置き場"
-                },
-                {
-                    "ID": "wrld_9dfaeb85-f3e9-4a9e-83fe-a03c891794e0",
-                    "Name": "_"
                 }
             ]
         }
