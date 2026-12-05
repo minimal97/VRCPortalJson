@@ -1347,6 +1347,46 @@
             "Category": "Community Labs",
             "Worlds": [
                 {
+                    "ID": "wrld_63a77738-a741-43a4-ad09-9c7231107430",
+                    "Name": "esquizo casa"
+                },
+                {
+                    "ID": "wrld_0f677923-0f4a-44ca-8b61-9935f2106e79",
+                    "Name": "cat coffee＆ade"
+                },
+                {
+                    "ID": "wrld_dc95c269-60c8-4253-b720-fea9803c4ae8",
+                    "Name": "crazy world so cool and crazy"
+                },
+                {
+                    "ID": "wrld_5a35b0eb-dc78-4301-8e28-d70e6b637cf1",
+                    "Name": "星降る薄明"
+                },
+                {
+                    "ID": "wrld_85f1e84d-e1e4-4760-90fd-f1343c47dcbe",
+                    "Name": "Phaedia's Tea Party"
+                },
+                {
+                    "ID": "wrld_915ee5c4-cc67-448e-8a0b-5a26a14133e9",
+                    "Name": "再现古镇-test world"
+                },
+                {
+                    "ID": "wrld_d235a3d2-9071-40f5-a860-814e67616365",
+                    "Name": "もちもち隠れ家"
+                },
+                {
+                    "ID": "wrld_0a6085a2-3230-4c5d-8736-0839c978aa29",
+                    "Name": "Illusion Dome"
+                },
+                {
+                    "ID": "wrld_6a9c99ba-87d7-4fb4-abd2-c087d24c78d8",
+                    "Name": "Hyiras' Home World"
+                },
+                {
+                    "ID": "wrld_1559ae8a-3657-448d-bbcf-c90d5c8a3eae",
+                    "Name": "Jester's Cyber Home WIP"
+                },
+                {
                     "ID": "wrld_a7cd2b70-ee5d-45ea-9d57-ce3065b70076",
                     "Name": "鑫の屋"
                 },
@@ -1425,46 +1465,6 @@
                 {
                     "ID": "wrld_5d51dc84-22f4-41e2-83e3-95faa1c50727",
                     "Name": "Bluntz Land"
-                },
-                {
-                    "ID": "wrld_5bccdb3b-04a8-4794-a2a2-9692a11fbc8c",
-                    "Name": "You Look Lonely․ I Can Fix That․"
-                },
-                {
-                    "ID": "wrld_91b98250-f594-46b3-88d6-3a047c3f1d00",
-                    "Name": "うちの趣味"
-                },
-                {
-                    "ID": "wrld_67fac5b0-2427-4830-82eb-e7761d0f89b1",
-                    "Name": "Older Waifuwehr® Lounge （Deprecated）"
-                },
-                {
-                    "ID": "wrld_80bbe6af-4cfb-4e82-b05a-3f68371b89a4",
-                    "Name": "Cozy Cube"
-                },
-                {
-                    "ID": "wrld_97f6ad73-725d-4961-9268-44c6e69603a4",
-                    "Name": "Kitchen"
-                },
-                {
-                    "ID": "wrld_ecde7ce2-9166-4aaf-a5f8-eb483d254433",
-                    "Name": "tgk World"
-                },
-                {
-                    "ID": "wrld_1786a3f6-709d-4ad2-92de-a038b9450315",
-                    "Name": "chickens world ＃2"
-                },
-                {
-                    "ID": "wrld_e90d8489-4358-4886-a4a8-fbc82be658fa",
-                    "Name": "There Is Nothing Here"
-                },
-                {
-                    "ID": "wrld_409f616b-aa6e-4e7b-9852-41f7c913df29",
-                    "Name": "SimpleCatchBall"
-                },
-                {
-                    "ID": "wrld_e34b4d71-d552-439a-8fe4-a677a45f9ba9",
-                    "Name": "chill"
                 }
             ]
         }
