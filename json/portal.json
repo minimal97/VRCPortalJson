@@ -1347,6 +1347,46 @@
             "Category": "Community Labs",
             "Worlds": [
                 {
+                    "ID": "wrld_a7ee91bd-da39-4ad8-aea9-6dba9312a647",
+                    "Name": "Orbital Hangar （Sonic Robo Blast 2）"
+                },
+                {
+                    "ID": "wrld_0c9ee80f-4b07-4538-ae20-3db5fe261e7c",
+                    "Name": "beta cuarto"
+                },
+                {
+                    "ID": "wrld_c94ccb6f-dc4c-4038-a9fc-5ca135d94826",
+                    "Name": "N․O․E"
+                },
+                {
+                    "ID": "wrld_bef7fade-38f5-4a3e-ae78-3ed86fa06911",
+                    "Name": "ALPHA TEST - Rave Forest"
+                },
+                {
+                    "ID": "wrld_fe654dfa-7aae-4d57-8d13-efa3617f772c",
+                    "Name": "Ray's clone world"
+                },
+                {
+                    "ID": "wrld_5afecd88-3e61-4f92-9b9e-cd481d176744",
+                    "Name": "абсолютно ничего здесь"
+                },
+                {
+                    "ID": "wrld_3234f034-be01-4f09-be0c-2acbe9d3f4f8",
+                    "Name": "こたつ卓 -TRPG Room-"
+                },
+                {
+                    "ID": "wrld_206da60e-7df6-4b1a-b41e-54bcb7ac6d7e",
+                    "Name": "월드 연습중․․"
+                },
+                {
+                    "ID": "wrld_7677e37b-2e65-42d5-ba41-b27a1b7888e9",
+                    "Name": "Circle of Meaning"
+                },
+                {
+                    "ID": "wrld_06a81a60-5b9c-4430-9ebe-43db1ed50829",
+                    "Name": "シロちゃんの和室"
+                },
+                {
                     "ID": "wrld_830bed72-cda3-4a71-b347-d3522d35f0bc",
                     "Name": "Silent Forest"
                 },
@@ -1425,46 +1465,6 @@
                 {
                     "ID": "wrld_904733fc-36ef-443e-afbf-56a20969f7f6",
                     "Name": "温馨的小家"
-                },
-                {
-                    "ID": "wrld_ec37d75d-6f9d-4b50-ac94-da5d5d15b497",
-                    "Name": "Dojima Residence （Night）"
-                },
-                {
-                    "ID": "wrld_b537d41f-4810-4635-977e-f3efc4012814",
-                    "Name": "The 1GB Void"
-                },
-                {
-                    "ID": "wrld_bddcf03d-bfb7-42ec-a874-1d97161afeb7",
-                    "Name": "Marry Abroad"
-                },
-                {
-                    "ID": "wrld_6ef0213e-e22d-474a-992c-f5a20328efa8",
-                    "Name": "VoraleLounge"
-                },
-                {
-                    "ID": "wrld_9a0be470-a04a-45e5-a116-85e0f9154bd9",
-                    "Name": "The Acolytes of the First Order of Vrc"
-                },
-                {
-                    "ID": "wrld_b3187b8e-687e-4bf0-9312-34c99439cf2b",
-                    "Name": "静谧小屋"
-                },
-                {
-                    "ID": "wrld_c5c084a1-5ce6-4a08-81f3-ecec886600f9",
-                    "Name": "The Meta Lounge"
-                },
-                {
-                    "ID": "wrld_00341e27-8c82-4276-a28d-f677fc17980f",
-                    "Name": "测试地图"
-                },
-                {
-                    "ID": "wrld_37ee6486-7d4d-42ae-bfc6-008df8af7b55",
-                    "Name": "Mew Club"
-                },
-                {
-                    "ID": "wrld_4d073193-bd72-46c2-83fc-2dbe44c4ef30",
-                    "Name": "にゃるの別邸"
                 }
             ]
         }
