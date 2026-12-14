@@ -1347,6 +1347,46 @@
             "Category": "Community Labs",
             "Worlds": [
                 {
+                    "ID": "wrld_6224f882-0143-4810-abcd-5fe33fcdaaa9",
+                    "Name": "kbot's musical journey - hardtruth"
+                },
+                {
+                    "ID": "wrld_4600f2e1-9fa2-47b5-b197-9cccf78f4443",
+                    "Name": "Space Hub"
+                },
+                {
+                    "ID": "wrld_b876140a-2513-4aae-b3c6-7bb0a1b4ab82",
+                    "Name": "茶叶休息地·测试图"
+                },
+                {
+                    "ID": "wrld_dd239eb7-5074-4aaa-9264-d5a1e00e5cc8",
+                    "Name": "RMP Ghadzi Military jail"
+                },
+                {
+                    "ID": "wrld_32f3e7d3-d281-4176-9d65-a0cc955a6562",
+                    "Name": "False Prophets"
+                },
+                {
+                    "ID": "wrld_b2f65588-7519-48ee-a823-bbfb6dfbec4b",
+                    "Name": "Umamusume˸ Pretty Derby - Washitsu"
+                },
+                {
+                    "ID": "wrld_f9c54940-a080-43d6-a0c6-442e38101b6d",
+                    "Name": "da klerb"
+                },
+                {
+                    "ID": "wrld_c9a56d5b-3311-4b6e-a41b-a2091257bd36",
+                    "Name": "Fox's Box"
+                },
+                {
+                    "ID": "wrld_ba675f10-45d7-4c80-97ba-8df56e1aac17",
+                    "Name": "アフターインスタンス"
+                },
+                {
+                    "ID": "wrld_2656f3ff-9c56-4b5e-b9d4-99b2fefba821",
+                    "Name": "Liminal_sun_pool"
+                },
+                {
                     "ID": "wrld_c13f9fa5-72d2-4117-92b9-d9c828f04cdd",
                     "Name": "F2F Test"
                 },
@@ -1425,46 +1465,6 @@
                 {
                     "ID": "wrld_a0627e1b-5ffa-45ce-bbb6-4ad14bfa3b77",
                     "Name": "Cabin Fever"
-                },
-                {
-                    "ID": "wrld_a75ba730-eefb-4dfe-ae3e-3ff1f9ca337e",
-                    "Name": "Yggdrasil"
-                },
-                {
-                    "ID": "wrld_bf78df20-7107-4c4f-9797-895080c2fcbe",
-                    "Name": "jedi temble"
-                },
-                {
-                    "ID": "wrld_1f55973f-edeb-4ad4-83a8-943751af044d",
-                    "Name": "Imperial's Bar"
-                },
-                {
-                    "ID": "wrld_7b601e9b-3598-451b-bf77-f71f3d82b670",
-                    "Name": "豆腐渣工程"
-                },
-                {
-                    "ID": "wrld_1cd8b925-7611-4fb5-9b28-1c01fc7f693d",
-                    "Name": "Recessed Courtyard"
-                },
-                {
-                    "ID": "wrld_06b41d65-f710-4440-9e1d-dbd48077e94c",
-                    "Name": "地獄の門 -Gate of Hell-"
-                },
-                {
-                    "ID": "wrld_f9b3be47-b112-4364-8247-ed3cd3a9091c",
-                    "Name": "测试"
-                },
-                {
-                    "ID": "wrld_5367e383-72e3-4a55-a3eb-b5ac259f13c3",
-                    "Name": "The ORIGINAL Triple Helix Bar"
-                },
-                {
-                    "ID": "wrld_587bd608-5e73-42d4-948c-59f188c6b05a",
-                    "Name": "LOR Neumatica GEMDIG Elevadora"
-                },
-                {
-                    "ID": "wrld_ffccfc78-47b3-4c1d-ad6b-db0543971545",
-                    "Name": "Evasis House"
                 }
             ]
         }
