@@ -1347,6 +1347,50 @@
             "Category": "Community Labs",
             "Worlds": [
                 {
+                    "ID": "wrld_c9d5f178-8358-4760-9311-1b80986f3fe0",
+                    "Name": "Teen X"
+                },
+                {
+                    "ID": "wrld_f7c6f468-c342-4b9f-8e2b-c5ae83e810e0",
+                    "Name": "Metastar Forest"
+                },
+                {
+                    "ID": "wrld_65a46fe5-4901-44cb-beab-9db749653e63",
+                    "Name": "Talvi"
+                },
+                {
+                    "ID": "wrld_13630dff-241c-49ab-9fe2-d690a5f95f9a",
+                    "Name": "お部屋"
+                },
+                {
+                    "ID": "wrld_ba6f9d2a-ec5c-4149-a1b8-38420ed3a202",
+                    "Name": "Misfit's Comfy Home"
+                },
+                {
+                    "ID": "wrld_b6049925-0650-45cb-8525-a62677fa5929",
+                    "Name": "ソフィナちゃん集会 夏祭り会場"
+                },
+                {
+                    "ID": "wrld_a0b0de3b-27f5-4680-8507-bce9f6cf260c",
+                    "Name": "VLR - Showroom"
+                },
+                {
+                    "ID": "wrld_effb1245-d16f-43c9-8946-d8120d6962b6",
+                    "Name": "My safe Place"
+                },
+                {
+                    "ID": "wrld_58eae607-6fd6-489f-a7cf-4edfff964556",
+                    "Name": "Sleep SUI"
+                },
+                {
+                    "ID": "wrld_01e2d77c-caf1-4914-a744-33a4065a0200",
+                    "Name": "Oisin's Test map"
+                },
+                {
+                    "ID": "wrld_89581b39-8d60-4770-8861-d59268a61e8e",
+                    "Name": "Hash Calculation Demo"
+                },
+                {
                     "ID": "wrld_38ce643e-d709-4379-ae21-54e2f433a2fd",
                     "Name": "yiyue 房间"
                 },
@@ -1421,50 +1465,6 @@
                 {
                     "ID": "wrld_04deb258-853a-43d8-be83-22e2fc5bcf15",
                     "Name": "Just a Simple Old Apartment"
-                },
-                {
-                    "ID": "wrld_09e587c6-5924-464f-a417-d8b5733507ff",
-                    "Name": "Club Greed Event World Project v1․0․00f Preview Free To Use"
-                },
-                {
-                    "ID": "wrld_8034342a-0253-4980-aadb-a03712098880",
-                    "Name": "BUI Hangout Palooza"
-                },
-                {
-                    "ID": "wrld_b885c870-e40c-44fd-8457-675b57976f08",
-                    "Name": "Sierra's Home"
-                },
-                {
-                    "ID": "wrld_d463b6ed-c9a3-49d6-84ef-83fe056e55e9",
-                    "Name": "Potato"
-                },
-                {
-                    "ID": "wrld_f29c5f4c-5c73-4c3d-99a5-98888f602513",
-                    "Name": "NeuroCube"
-                },
-                {
-                    "ID": "wrld_e7a03359-8f4a-4f77-9310-5857b9f19e25",
-                    "Name": "시바나방송실"
-                },
-                {
-                    "ID": "wrld_a3f88cc6-cb45-40d5-879e-ab2c1ba30b79",
-                    "Name": "Fluffy's Flywheels garage"
-                },
-                {
-                    "ID": "wrld_74279586-6c8f-4ae1-9bcc-1565d5e81ed6",
-                    "Name": "［WWG］ 왁타버스 증권거래소 WAKSDAQ"
-                },
-                {
-                    "ID": "wrld_e6f757db-3893-4dfe-a9de-e2910b0537cc",
-                    "Name": "Cloud-Nine"
-                },
-                {
-                    "ID": "wrld_a1063e8d-f7a1-4343-97b9-cc7b0426a514",
-                    "Name": "abaddo PublicHome"
-                },
-                {
-                    "ID": "wrld_ae63bba2-527a-411b-8f7f-7f36cb977d47",
-                    "Name": "Flatpaper Speakeasy Cafe"
                 }
             ]
         }
