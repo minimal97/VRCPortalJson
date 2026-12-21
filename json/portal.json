@@ -1347,6 +1347,50 @@
             "Category": "Community Labs",
             "Worlds": [
                 {
+                    "ID": "wrld_17f110d5-d8f1-4cb0-8f85-a286ae39d86a",
+                    "Name": "（WIP） Historic Downtown Goiania‚ Brazilǃ"
+                },
+                {
+                    "ID": "wrld_15a9f0c1-03b5-473f-9e1d-52898f005ab4",
+                    "Name": "KOUYA誕生日会2025"
+                },
+                {
+                    "ID": "wrld_a92920e7-9111-431e-b1e2-eea94820878e",
+                    "Name": "fox nations world"
+                },
+                {
+                    "ID": "wrld_a3ee3dd0-a8dc-4753-a2e3-046ffba551d5",
+                    "Name": "Star's world"
+                },
+                {
+                    "ID": "wrld_4733716a-5d32-4c3f-81f8-25ccf5fbc8f9",
+                    "Name": "Spooky Farm"
+                },
+                {
+                    "ID": "wrld_c41da961-5426-43f9-9f78-5a6ebbef5522",
+                    "Name": "Burrito's First Home"
+                },
+                {
+                    "ID": "wrld_a03c72d3-0d98-4e42-9d91-17ed645a1771",
+                    "Name": "Topi's Bedroom"
+                },
+                {
+                    "ID": "wrld_5323b790-6ad3-40b4-9648-63178faf4c73",
+                    "Name": "CN_中文挂机"
+                },
+                {
+                    "ID": "wrld_532af33f-e025-4d85-8bdd-fb9104c04ba9",
+                    "Name": "Animatic Sadness"
+                },
+                {
+                    "ID": "wrld_8ef8480c-3bb1-4e47-9e62-c8c7a539668d",
+                    "Name": "龙杰子的卧室"
+                },
+                {
+                    "ID": "wrld_c159ac25-eeec-44f5-8bb6-f22b4d889159",
+                    "Name": "into the Cloud"
+                },
+                {
                     "ID": "wrld_c9d5f178-8358-4760-9311-1b80986f3fe0",
                     "Name": "Teen X"
                 },
@@ -1421,50 +1465,6 @@
                 {
                     "ID": "wrld_e2ff311c-be55-4676-bfa1-26186b4058e3",
                     "Name": "The R․E․D（w․i․p）"
-                },
-                {
-                    "ID": "wrld_f5324b2e-fb7b-4e97-bc70-eee2df3ae060",
-                    "Name": "TestWorld"
-                },
-                {
-                    "ID": "wrld_f96f8d36-18c2-4a17-8dcd-3ab8d430e2e8",
-                    "Name": "Test world 3"
-                },
-                {
-                    "ID": "wrld_10af572e-9fc2-4a4a-94c2-d71ffd062112",
-                    "Name": "みらおの小さなBAR2 Night"
-                },
-                {
-                    "ID": "wrld_2d96a259-7e8b-4dde-9a29-bff6c7263be3",
-                    "Name": "Mindlab Destiny 2"
-                },
-                {
-                    "ID": "wrld_57a0ef33-f9fd-44b6-b850-ee608290ef51",
-                    "Name": "․․․Jesus nos mira"
-                },
-                {
-                    "ID": "wrld_e8fac5a0-2135-44fc-ab6e-da00b836227a",
-                    "Name": "지니의 홈스윗홈"
-                },
-                {
-                    "ID": "wrld_8d355f49-24a7-4b53-a726-1312df05dc01",
-                    "Name": "MsSaucy's Night bar"
-                },
-                {
-                    "ID": "wrld_98200b97-8311-4fa4-b2e0-5fa24b4b290e",
-                    "Name": "Hoppou Legion Putt Putt"
-                },
-                {
-                    "ID": "wrld_e358f230-e424-41f7-9f76-65041a9b0a31",
-                    "Name": "HexShelter"
-                },
-                {
-                    "ID": "wrld_5781b494-7480-4d9c-b8ea-41dde7524f73",
-                    "Name": "Dark City2"
-                },
-                {
-                    "ID": "wrld_04deb258-853a-43d8-be83-22e2fc5bcf15",
-                    "Name": "Just a Simple Old Apartment"
                 }
             ]
         }
