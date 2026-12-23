@@ -1347,6 +1347,50 @@
             "Category": "Community Labs",
             "Worlds": [
                 {
+                    "ID": "wrld_9efa896c-493b-4364-95fb-0279a4678f98",
+                    "Name": "․"
+                },
+                {
+                    "ID": "wrld_f4b093f7-52bd-4638-ac4b-b662ca2a2d5c",
+                    "Name": "Taipei Kenna Cafe - update （Nov 2025）"
+                },
+                {
+                    "ID": "wrld_3c46db6c-b5f6-4f66-9b02-136c4ee27eec",
+                    "Name": "たそがれメモリー"
+                },
+                {
+                    "ID": "wrld_8cfa8aa9-d82b-4b22-a51c-674765c42834",
+                    "Name": "フィヨルド戦闘空域"
+                },
+                {
+                    "ID": "wrld_416cd326-b885-4d39-a33b-23f738f31b64",
+                    "Name": "BudZ's Chill World"
+                },
+                {
+                    "ID": "wrld_42c40d5c-2f20-4d93-9eba-59a6f0eccf66",
+                    "Name": "VacationhomeUnderConstruction"
+                },
+                {
+                    "ID": "wrld_b329ec21-e674-49ef-9b3b-700a67016376",
+                    "Name": "SC1VR History Show"
+                },
+                {
+                    "ID": "wrld_c7144a1e-3b81-4c5e-a730-bba652ac5bc4",
+                    "Name": "My Home․"
+                },
+                {
+                    "ID": "wrld_109c0ad6-fd87-4812-af01-f63ee3d9b01d",
+                    "Name": "Goober"
+                },
+                {
+                    "ID": "wrld_42f53f5d-ae92-4cb1-af3a-1cacfc84a817",
+                    "Name": "House-M"
+                },
+                {
+                    "ID": "wrld_4e338173-f628-488d-b4e8-67e374939aba",
+                    "Name": "NemasuProMoudlerPlayer v20260516"
+                },
+                {
                     "ID": "wrld_26014bf3-e36d-4196-ba26-53bedcf93b98",
                     "Name": "ants chill world"
                 },
@@ -1421,50 +1465,6 @@
                 {
                     "ID": "wrld_5323b790-6ad3-40b4-9648-63178faf4c73",
                     "Name": "CN_中文挂机"
-                },
-                {
-                    "ID": "wrld_532af33f-e025-4d85-8bdd-fb9104c04ba9",
-                    "Name": "Animatic Sadness"
-                },
-                {
-                    "ID": "wrld_8ef8480c-3bb1-4e47-9e62-c8c7a539668d",
-                    "Name": "龙杰子的卧室"
-                },
-                {
-                    "ID": "wrld_c159ac25-eeec-44f5-8bb6-f22b4d889159",
-                    "Name": "into the Cloud"
-                },
-                {
-                    "ID": "wrld_c9d5f178-8358-4760-9311-1b80986f3fe0",
-                    "Name": "Teen X"
-                },
-                {
-                    "ID": "wrld_f7c6f468-c342-4b9f-8e2b-c5ae83e810e0",
-                    "Name": "Metastar Forest"
-                },
-                {
-                    "ID": "wrld_65a46fe5-4901-44cb-beab-9db749653e63",
-                    "Name": "Talvi"
-                },
-                {
-                    "ID": "wrld_13630dff-241c-49ab-9fe2-d690a5f95f9a",
-                    "Name": "お部屋"
-                },
-                {
-                    "ID": "wrld_ba6f9d2a-ec5c-4149-a1b8-38420ed3a202",
-                    "Name": "Misfit's Comfy Home"
-                },
-                {
-                    "ID": "wrld_b6049925-0650-45cb-8525-a62677fa5929",
-                    "Name": "ソフィナちゃん集会 夏祭り会場"
-                },
-                {
-                    "ID": "wrld_a0b0de3b-27f5-4680-8507-bce9f6cf260c",
-                    "Name": "VLR - Showroom"
-                },
-                {
-                    "ID": "wrld_effb1245-d16f-43c9-8946-d8120d6962b6",
-                    "Name": "My safe Place"
                 }
             ]
         }
