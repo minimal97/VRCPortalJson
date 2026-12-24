@@ -1347,6 +1347,50 @@
             "Category": "Community Labs",
             "Worlds": [
                 {
+                    "ID": "wrld_3597c746-8fa3-4f61-9edd-b44371f5e2e2",
+                    "Name": "Stars2"
+                },
+                {
+                    "ID": "wrld_e8103ff4-7f2f-4b2d-8af8-733386cc3add",
+                    "Name": "t3ch's solitary room"
+                },
+                {
+                    "ID": "wrld_9189716c-5163-42c8-8800-b4723f17afde",
+                    "Name": "Fazruu World 1"
+                },
+                {
+                    "ID": "wrld_fbb43492-d1d3-4eb6-9c01-5a27faf8408b",
+                    "Name": "new vrc home wip"
+                },
+                {
+                    "ID": "wrld_48f25b60-5160-4140-880d-c01a5f9ab412",
+                    "Name": "DC's Chill"
+                },
+                {
+                    "ID": "wrld_d37444c8-ed47-446c-b8d0-0aeb70bb95f8",
+                    "Name": "PUZZLEFERAX"
+                },
+                {
+                    "ID": "wrld_9b6066ac-f5b3-4d7b-9d20-cb710e2fea0e",
+                    "Name": "Test"
+                },
+                {
+                    "ID": "wrld_346f3039-bbd0-4eb6-9568-88e3a6e30b1e",
+                    "Name": "world1sus"
+                },
+                {
+                    "ID": "wrld_5188482f-df66-4ebe-990c-179b310db8e7",
+                    "Name": "Japanese Warhammer Home"
+                },
+                {
+                    "ID": "wrld_37713f5e-71a8-400e-9dc9-844d78397d17",
+                    "Name": "Proto Plane"
+                },
+                {
+                    "ID": "wrld_456b71e8-9012-46e6-a984-8d5447e6aace",
+                    "Name": "Brother's Forum"
+                },
+                {
                     "ID": "wrld_9efa896c-493b-4364-95fb-0279a4678f98",
                     "Name": "․"
                 },
@@ -1421,50 +1465,6 @@
                 {
                     "ID": "wrld_e74fde5e-bc2c-42b6-9212-54e074ffa52d",
                     "Name": "The Broken Hangout"
-                },
-                {
-                    "ID": "wrld_5bf7d95c-eff1-4110-9c4d-af83d923ec66",
-                    "Name": "Phillydelphia"
-                },
-                {
-                    "ID": "wrld_29a3c827-4c01-44eb-98ac-51b1f3ee86fe",
-                    "Name": "SRoom"
-                },
-                {
-                    "ID": "wrld_72b16350-ca38-481a-b37b-c6961abc3d7e",
-                    "Name": "鋼管舞包廂"
-                },
-                {
-                    "ID": "wrld_17f110d5-d8f1-4cb0-8f85-a286ae39d86a",
-                    "Name": "（WIP） Historic Downtown Goiania‚ Brazilǃ"
-                },
-                {
-                    "ID": "wrld_15a9f0c1-03b5-473f-9e1d-52898f005ab4",
-                    "Name": "KOUYA誕生日会2025"
-                },
-                {
-                    "ID": "wrld_a92920e7-9111-431e-b1e2-eea94820878e",
-                    "Name": "fox nations world"
-                },
-                {
-                    "ID": "wrld_a3ee3dd0-a8dc-4753-a2e3-046ffba551d5",
-                    "Name": "Star's world"
-                },
-                {
-                    "ID": "wrld_4733716a-5d32-4c3f-81f8-25ccf5fbc8f9",
-                    "Name": "Spooky Farm"
-                },
-                {
-                    "ID": "wrld_c41da961-5426-43f9-9f78-5a6ebbef5522",
-                    "Name": "Burrito's First Home"
-                },
-                {
-                    "ID": "wrld_a03c72d3-0d98-4e42-9d91-17ed645a1771",
-                    "Name": "Topi's Bedroom"
-                },
-                {
-                    "ID": "wrld_5323b790-6ad3-40b4-9648-63178faf4c73",
-                    "Name": "CN_中文挂机"
                 }
             ]
         }
