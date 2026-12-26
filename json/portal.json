@@ -1347,6 +1347,50 @@
             "Category": "Community Labs",
             "Worlds": [
                 {
+                    "ID": "wrld_559d89d3-bfb5-4b89-af78-17acc5130c81",
+                    "Name": "cora world"
+                },
+                {
+                    "ID": "wrld_ac3996dc-7e39-417e-b419-7dd004c30c5f",
+                    "Name": "A small Collection"
+                },
+                {
+                    "ID": "wrld_8dcb56a0-ecee-4a15-be70-1f5c95a6f863",
+                    "Name": "Sixth Magnitude Star - My Hero Academia"
+                },
+                {
+                    "ID": "wrld_bb508881-a68b-4cb6-aa8a-88108decf45d",
+                    "Name": "Salem and relax"
+                },
+                {
+                    "ID": "wrld_8924e92d-7110-4800-b523-caaf9cc703a5",
+                    "Name": "The Blackout"
+                },
+                {
+                    "ID": "wrld_a0f997a5-ca01-43ed-a0dd-afed1570d440",
+                    "Name": "ハーフアニバーサリー写真展"
+                },
+                {
+                    "ID": "wrld_c5ee9f7a-a113-4b5d-a11d-0c52db7f0018",
+                    "Name": "Window Gazing"
+                },
+                {
+                    "ID": "wrld_b2fed5d0-c1d8-4082-ac15-49878a0fdb2c",
+                    "Name": "Jedi temple"
+                },
+                {
+                    "ID": "wrld_670fb835-b1a5-4974-be60-f16290759331",
+                    "Name": "My guilty"
+                },
+                {
+                    "ID": "wrld_1b7d8a0a-8614-4547-98be-75aacb510c22",
+                    "Name": "304号室にお住まい"
+                },
+                {
+                    "ID": "wrld_7eb738e9-67d2-45a6-a0c3-356dfb751f2e",
+                    "Name": "Midnight Mansion"
+                },
+                {
                     "ID": "wrld_48f6f60e-e9fc-4c18-9a31-1344f4609491",
                     "Name": "Edge of the Metaverse - 37th Floor"
                 },
@@ -1421,50 +1465,6 @@
                 {
                     "ID": "wrld_346f3039-bbd0-4eb6-9568-88e3a6e30b1e",
                     "Name": "world1sus"
-                },
-                {
-                    "ID": "wrld_5188482f-df66-4ebe-990c-179b310db8e7",
-                    "Name": "Japanese Warhammer Home"
-                },
-                {
-                    "ID": "wrld_37713f5e-71a8-400e-9dc9-844d78397d17",
-                    "Name": "Proto Plane"
-                },
-                {
-                    "ID": "wrld_456b71e8-9012-46e6-a984-8d5447e6aace",
-                    "Name": "Brother's Forum"
-                },
-                {
-                    "ID": "wrld_9efa896c-493b-4364-95fb-0279a4678f98",
-                    "Name": "․"
-                },
-                {
-                    "ID": "wrld_f4b093f7-52bd-4638-ac4b-b662ca2a2d5c",
-                    "Name": "Taipei Kenna Cafe - update （Nov 2025）"
-                },
-                {
-                    "ID": "wrld_3c46db6c-b5f6-4f66-9b02-136c4ee27eec",
-                    "Name": "たそがれメモリー"
-                },
-                {
-                    "ID": "wrld_8cfa8aa9-d82b-4b22-a51c-674765c42834",
-                    "Name": "フィヨルド戦闘空域"
-                },
-                {
-                    "ID": "wrld_416cd326-b885-4d39-a33b-23f738f31b64",
-                    "Name": "BudZ's Chill World"
-                },
-                {
-                    "ID": "wrld_42c40d5c-2f20-4d93-9eba-59a6f0eccf66",
-                    "Name": "VacationhomeUnderConstruction"
-                },
-                {
-                    "ID": "wrld_b329ec21-e674-49ef-9b3b-700a67016376",
-                    "Name": "SC1VR History Show"
-                },
-                {
-                    "ID": "wrld_c7144a1e-3b81-4c5e-a730-bba652ac5bc4",
-                    "Name": "My Home․"
                 }
             ]
         }
