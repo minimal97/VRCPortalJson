@@ -1347,6 +1347,50 @@
             "Category": "Community Labs",
             "Worlds": [
                 {
+                    "ID": "wrld_3b1af019-67c3-4a6c-b406-6f1d309888e5",
+                    "Name": "Underground Mass Altar"
+                },
+                {
+                    "ID": "wrld_1fa39d87-0eba-499c-a8e0-c8dbcdbccf40",
+                    "Name": "Kuma Home"
+                },
+                {
+                    "ID": "wrld_8aed4161-e80c-4010-99a3-c7019e853731",
+                    "Name": "焼け落ちた剣の星"
+                },
+                {
+                    "ID": "wrld_8b9bb7b0-ecf6-4a62-9fee-1890c2bcb449",
+                    "Name": "SharkConLobby"
+                },
+                {
+                    "ID": "wrld_48084ecd-24c1-44fb-8995-b121b2b9a85c",
+                    "Name": "almatia's hangout"
+                },
+                {
+                    "ID": "wrld_d84e2bf6-61f8-4172-ace7-d83ef7dab9b8",
+                    "Name": "Lone Orbit"
+                },
+                {
+                    "ID": "wrld_c0c90a5d-dc3f-403e-a73e-8082d8c9a910",
+                    "Name": "Just 群青日和"
+                },
+                {
+                    "ID": "wrld_e3601730-171f-47e1-9312-143be0433d28",
+                    "Name": "_Cookie's House"
+                },
+                {
+                    "ID": "wrld_87162da5-70de-4ee2-9518-615210c585fc",
+                    "Name": "MuriCafe 20220108"
+                },
+                {
+                    "ID": "wrld_15a018df-4694-46bc-a297-9746ee84b98e",
+                    "Name": "Miku Hologram Concert"
+                },
+                {
+                    "ID": "wrld_4dc06abc-54f4-4800-b076-30f152f071fd",
+                    "Name": "Codename Generator"
+                },
+                {
                     "ID": "wrld_559d89d3-bfb5-4b89-af78-17acc5130c81",
                     "Name": "cora world"
                 },
@@ -1421,50 +1465,6 @@
                 {
                     "ID": "wrld_45489a85-5d2d-49c0-b9e9-1ab74a7182cb",
                     "Name": "Pool Table"
-                },
-                {
-                    "ID": "wrld_1d801411-6c82-4190-8673-547b01eed03c",
-                    "Name": "guanshanglai的新别墅"
-                },
-                {
-                    "ID": "wrld_c8cbd39c-9df8-4f5d-a39a-7ef8ce4653cf",
-                    "Name": "Random World Im working on"
-                },
-                {
-                    "ID": "wrld_a71b1971-b93a-48ee-8a02-81aed8df74b8",
-                    "Name": "Speaker Reaction Theater"
-                },
-                {
-                    "ID": "wrld_3597c746-8fa3-4f61-9edd-b44371f5e2e2",
-                    "Name": "Stars2"
-                },
-                {
-                    "ID": "wrld_e8103ff4-7f2f-4b2d-8af8-733386cc3add",
-                    "Name": "t3ch's solitary room"
-                },
-                {
-                    "ID": "wrld_9189716c-5163-42c8-8800-b4723f17afde",
-                    "Name": "Fazruu World 1"
-                },
-                {
-                    "ID": "wrld_fbb43492-d1d3-4eb6-9c01-5a27faf8408b",
-                    "Name": "new vrc home wip"
-                },
-                {
-                    "ID": "wrld_48f25b60-5160-4140-880d-c01a5f9ab412",
-                    "Name": "DC's Chill"
-                },
-                {
-                    "ID": "wrld_d37444c8-ed47-446c-b8d0-0aeb70bb95f8",
-                    "Name": "PUZZLEFERAX"
-                },
-                {
-                    "ID": "wrld_9b6066ac-f5b3-4d7b-9d20-cb710e2fea0e",
-                    "Name": "Test"
-                },
-                {
-                    "ID": "wrld_346f3039-bbd0-4eb6-9568-88e3a6e30b1e",
-                    "Name": "world1sus"
                 }
             ]
         }
