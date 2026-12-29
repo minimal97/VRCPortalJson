@@ -1347,6 +1347,50 @@
             "Category": "Community Labs",
             "Worlds": [
                 {
+                    "ID": "wrld_e208bcb5-f043-42d7-9128-46d33420d54d",
+                    "Name": "K'Word"
+                },
+                {
+                    "ID": "wrld_4b6955da-db0f-41d2-ad98-c65ae1e73967",
+                    "Name": "Chille Mille vlt auch bissle ''ERP'' ∗_∗"
+                },
+                {
+                    "ID": "wrld_d89601e8-1a29-45bb-a20f-2ef20af90af3",
+                    "Name": "warhammer hangout"
+                },
+                {
+                    "ID": "wrld_ae2ae34d-1720-476c-b10f-4a8a14d595c9",
+                    "Name": "teruho-me"
+                },
+                {
+                    "ID": "wrld_4c158631-8fce-4fa8-9958-dcf8847ddfca",
+                    "Name": "Vamptians world"
+                },
+                {
+                    "ID": "wrld_77121c25-555d-4a7b-b192-ef2c06d837b0",
+                    "Name": "Polbarhouse"
+                },
+                {
+                    "ID": "wrld_65ffc8b4-79c5-4a87-a4b8-1ad1698e45fd",
+                    "Name": "Whispering Drops"
+                },
+                {
+                    "ID": "wrld_6aa728fc-60cf-4811-9e8d-b323e306105b",
+                    "Name": "铸币的小家"
+                },
+                {
+                    "ID": "wrld_53f940a8-9248-4851-9b70-af62f0512f41",
+                    "Name": "大隅ルーム"
+                },
+                {
+                    "ID": "wrld_42d071e4-1606-4491-a70d-061d869f435b",
+                    "Name": "JUST Double Dream"
+                },
+                {
+                    "ID": "wrld_96fbb4a0-6783-460d-88b2-bd7cf3947df2",
+                    "Name": "もものいえ"
+                },
+                {
                     "ID": "wrld_cd0289c2-d1e0-4dc7-b3a9-3ce2f14e3d0d",
                     "Name": "Café ＆ Bar Arcana"
                 },
@@ -1421,50 +1465,6 @@
                 {
                     "ID": "wrld_e3601730-171f-47e1-9312-143be0433d28",
                     "Name": "_Cookie's House"
-                },
-                {
-                    "ID": "wrld_87162da5-70de-4ee2-9518-615210c585fc",
-                    "Name": "MuriCafe 20220108"
-                },
-                {
-                    "ID": "wrld_15a018df-4694-46bc-a297-9746ee84b98e",
-                    "Name": "Miku Hologram Concert"
-                },
-                {
-                    "ID": "wrld_4dc06abc-54f4-4800-b076-30f152f071fd",
-                    "Name": "Codename Generator"
-                },
-                {
-                    "ID": "wrld_559d89d3-bfb5-4b89-af78-17acc5130c81",
-                    "Name": "cora world"
-                },
-                {
-                    "ID": "wrld_ac3996dc-7e39-417e-b419-7dd004c30c5f",
-                    "Name": "A small Collection"
-                },
-                {
-                    "ID": "wrld_8dcb56a0-ecee-4a15-be70-1f5c95a6f863",
-                    "Name": "Sixth Magnitude Star - My Hero Academia"
-                },
-                {
-                    "ID": "wrld_bb508881-a68b-4cb6-aa8a-88108decf45d",
-                    "Name": "Salem and relax"
-                },
-                {
-                    "ID": "wrld_8924e92d-7110-4800-b523-caaf9cc703a5",
-                    "Name": "The Blackout"
-                },
-                {
-                    "ID": "wrld_a0f997a5-ca01-43ed-a0dd-afed1570d440",
-                    "Name": "ハーフアニバーサリー写真展"
-                },
-                {
-                    "ID": "wrld_c5ee9f7a-a113-4b5d-a11d-0c52db7f0018",
-                    "Name": "Window Gazing"
-                },
-                {
-                    "ID": "wrld_b2fed5d0-c1d8-4082-ac15-49878a0fdb2c",
-                    "Name": "Jedi temple"
                 }
             ]
         }
